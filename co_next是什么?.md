@@ -1,6 +1,6 @@
 在使用zco的时候，传给GeneratorFunction的第一个参数 是co_next(暂且将其命名为co_next)，这是一个函数.
 
-`co_next` 主要用来替代原有callback形式API的回调函数，比如文件模块"fs"的API，下面是一个例子：
+__`co_next` 主要用来替代原有callback形式API的回调函数__，比如文件模块"fs"的API，下面是一个例子：
 
 ```js
  
@@ -20,4 +20,15 @@ co(function*(co_next){
 
 考虑到当 这样的异步操作相对多之后，原始的回调函数的形式将很难书写处理逻辑。
 
-原本的回调函数接收多少参数，那么co_next也会接收相应多的参数。
+__原本的回调函数接收多少参数，那么co_next也会接收相应多的参数。__
+
+使用`co_next`可以方便地做很多事，比如在某个位置等待10秒 可以这样写：
+
+```js
+  co(function*(co_next){
+    yield setTimeout(co_next,10*1000);//等待10秒
+    //10秒之后再做其他事情
+  })()
+```
+
+__每使用一次`co_next` ,前面必有一个`yield`__
