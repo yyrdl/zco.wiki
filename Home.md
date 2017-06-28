@@ -2,9 +2,9 @@ Welcome to the zco wiki!
 
 在wiki里记录一下zco的开发历程。
 
-zco 是一个基于generator的流程控制框架，受tj co项目的启发，追求简洁，高效，不依赖Promise.
+zco 是一个基于generator的流程控制框架，受tj co项目的启发，追求简洁，高效.
 
-使用zco 不仅可以避免繁琐的Promise包装，还提供`defer`、`zco.all`、完整异步调用堆栈等高级功能。
+zco 不仅可以避免繁琐的Promise包装，还提供`defer`、`zco.all`、完整异步调用堆栈等高级功能。
 
 [为什么开发zco](https://github.com/yyrdl/zco/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%BC%80%E5%8F%91zco%3F)
 
